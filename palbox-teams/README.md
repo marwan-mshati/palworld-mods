@@ -5,7 +5,7 @@ A UE4SS Lua mod that adds persistent, named **groups** of Pals to the Palbox.
 - Select Pals with Ctrl-click, assign them to groups, and see group badges on the Palbox grid.
 - Sort and manage groups from popup menus.
 - Open the Palbox from anywhere inside a base with a hotkey (F7).
-- **New in v1.3:** per-group protection flags (condensing, selling, butchering, releasing), shown with a lock marker. Protection follows each Pal's persistent individual ID. It is stored by the mod and offered through a lookup and filter API. The mod does not change Pal save data, and it does not claim to block the game's own destructive actions yet.
+- **New in v1.3:** per-group protection flags (condensing, selling, butchering, releasing), shown with a lock marker. Flags follow each Pal's persistent individual ID, are stored by the mod without touching Pal save data, and are exposed through a lookup and filter API; enforcement inside the game's own menus is the next step.
 
 v1.2.2 is the last stable release; v1.3 here is the newest source.
 

@@ -4,9 +4,9 @@ A balance overhaul of Palworld's world loot. It covers chests, dungeons, supply 
 
 | Path | Contents |
 |---|---|
-| `tools/generate_editions.js` | Node.js generator. It reads the game's DataTables from a local export (not included), classifies every loot row by source and region, applies the rules and writes a **sparse** patch that changes only `WeightInSlot`, `MinNum` and `MaxNum` where they differ from vanilla. No rows are added or deleted, and no structure is changed |
+| `tools/generate_editions.js` | Node.js generator. It reads the game's DataTables from a local export, classifies every loot row by source and region, applies the rules and writes a **sparse** patch that changes only `WeightInSlot`, `MinNum` and `MaxNum` where they differ from vanilla. No rows are added or deleted, and no structure is changed |
 | `tools/loot_rules.json` | Declarative rules: source categories, regional multipliers, protected item classes, exclusions |
 | `CompleteProgressiveWorldLootOverhaul/raw/world_loot_overhaul.json` | The generated PalSchema patch (Progressive edition) |
-| `CompleteProgressiveWorldLootOverhaul/README.txt` | The player-facing description: scope, balance, protected rewards, known unresolved data |
+| `CompleteProgressiveWorldLootOverhaul/README.txt` | The player-facing description: scope, balance and protected rewards |
 
 Install: copy `CompleteProgressiveWorldLootOverhaul/` into `Palworld\Pal\Binaries\Win64\ue4ss\Mods\PalSchema\mods\` (UE4SS and PalSchema required). The 3x and 5x editions are produced by the same generator.
