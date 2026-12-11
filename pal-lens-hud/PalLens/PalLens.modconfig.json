@@ -2,7 +2,7 @@
   "meta": {
     "game": true,
     "vers": "1.0",
-    "auth": "marwan-1246",
+    "auth": "marwan-mshati",
     "desc": "Lua-only Palworld information lens. The full configuration remains in PalLens.userconfig.lua."
   },
   "EnableMod": {
