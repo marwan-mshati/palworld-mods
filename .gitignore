@@ -1,0 +1,14 @@
+node_modules/
+*.log
+*.response.txt
+Binaries/
+Intermediate/
+Logs/
+Backup/
+*.pak
+*.utoc
+*.ucas
+*.zip
+Changed Rows.tsv
+Build Report.json
+.DS_Store

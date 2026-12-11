@@ -1,0 +1,23 @@
+{
+  "ModName": "Pal Lens",
+  "PackageName": "PalLens",
+  "Thumbnail": "",
+  "Version": "1.0",
+  "DebugMode": false,
+  "MinRevision": 82182,
+  "Author": "marwan-1246",
+  "Dependencies": null,
+  "Tags": [
+    "Utilities",
+    "Gameplay",
+    "User Interface"
+  ],
+  "InstallRule": [
+    {
+      "Type": "Lua",
+      "Targets": [
+        "./Scripts"
+      ]
+    }
+  ]
+}

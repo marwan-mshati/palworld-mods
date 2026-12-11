@@ -1,0 +1,25 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Pal Lens Editor Builder",
+  "Description": "Editor-only deterministic asset builder for the Pal Lens hybrid test.",
+  "Category": "Modding",
+  "CreatedBy": "Pal Lens",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Plugins": [
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "PalLensEditorBuilder",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

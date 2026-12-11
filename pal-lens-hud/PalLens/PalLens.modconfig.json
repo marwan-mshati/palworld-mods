@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "game": true,
+    "vers": "1.0",
+    "auth": "marwan-1246",
+    "desc": "Lua-only Palworld information lens. The full configuration remains in PalLens.userconfig.lua."
+  },
+  "EnableMod": {
+    "type": "boolean",
+    "name": "Enable Pal Lens",
+    "desc": "Master switch.",
+    "init": true,
+    "live": true
+  },
+  "DISPLAY": {
+    "type": "object",
+    "desc": "Safe display and timing options.",
+    "data": {
+      "DisplayMode": {
+        "type": "integer",
+        "name": "Display Mode",
+        "desc": "1 Always On, 2 Hold Alt, 3 Aim Mode.",
+        "opts": { "min": 1, "max": 3, "step": 1 },
+        "init": 1,
+        "live": 1
+      },
+      "DisplayModeCycleKey": {
+        "type": "integer",
+        "name": "Display Mode Cycle Key",
+        "desc": "Function-key number F1 through F12. Default 6 means F6.",
+        "opts": { "min": 1, "max": 12, "step": 1 },
+        "init": 6,
+        "live": 6
+      },
+      "HoldKey": {
+        "type": "integer",
+        "name": "Hold Key",
+        "desc": "1 Left Alt, 2 Right Alt, 3 Left Shift, 4 Right Shift, 5 Left Control, 6 Right Control.",
+        "opts": { "min": 1, "max": 6, "step": 1 },
+        "init": 1,
+        "live": 1
+      },
+      "AimKey": {
+        "type": "integer",
+        "name": "Aim Key",
+        "desc": "1 Right Mouse, 2 Left Mouse, 3 Middle Mouse, 4 Left Alt.",
+        "opts": { "min": 1, "max": 4, "step": 1 },
+        "init": 1,
+        "live": 1
+      },
+      "RememberDisplayMode": {
+        "type": "boolean",
+        "name": "Remember Display Mode",
+        "desc": "Restore a mode selected at runtime on the next launch.",
+        "init": true,
+        "live": true
+      },
+      "ShowDisplayModeNotification": {
+        "type": "boolean",
+        "name": "Show Mode Notification",
+        "desc": "Show a small temporary message after cycling modes.",
+        "init": true,
+        "live": true
+      },
+      "PanelPositionMode": {
+        "type": "integer",
+        "name": "Panel Position Mode",
+        "desc": "1 Above Target, 2 Fixed Position.",
+        "opts": { "min": 1, "max": 2, "step": 1 },
+        "init": 1,
+        "live": 1
+      },
+      "DebugForceFixedPosition": {
+        "type": "boolean",
+        "name": "Force Fixed Position",
+        "desc": "Force the proven fixed renderer instead of above-target placement.",
+        "init": false,
+        "live": false
+      },
+      "EnableVisibilityDiagnostics": {
+        "type": "boolean",
+        "name": "Visibility Diagnostics",
+        "desc": "Log renderer state changes and first draw attempts without per-frame spam.",
+        "init": false,
+        "live": false
+      },
+      "AboveTargetFallbackToFixed": {
+        "type": "boolean",
+        "name": "Above Target Safe Fallback",
+        "desc": "Use the proven fixed position whenever projection cannot produce finite screen coordinates.",
+        "init": true,
+        "live": true
+      },
+      "AboveTargetVerticalOffset": {
+        "type": "integer",
+        "name": "Above Target Offset",
+        "desc": "Vertical clearance above the projected Pal anchor.",
+        "opts": { "min": 0, "max": 300, "step": 5 },
+        "init": 40,
+        "live": 40
+      },
+      "PositionSmoothing": {
+        "type": "boolean",
+        "name": "Position Smoothing",
+        "desc": "Smooth only the numeric screen position of the card.",
+        "init": true,
+        "live": true
+      },
+      "PositionSmoothingSpeed": {
+        "type": "float",
+        "name": "Smoothing Speed",
+        "desc": "Higher values follow the target more quickly.",
+        "opts": { "min": 1, "max": 40, "step": 1 },
+        "init": 14,
+        "live": 14
+      },
+      "RequireAimInput": {
+        "type": "boolean",
+        "name": "Require Aim Input",
+        "desc": "Require weapon or mounted aim state in addition to a valid crosshair target.",
+        "init": false,
+        "live": false
+      },
+      "EnableADSReacquisitionDiagnostics": {
+        "type": "boolean",
+        "name": "ADS Reacquisition Diagnostics",
+        "desc": "Log ADS press, release, immediate scan, reacquisition, rejection, and visibility transitions without per-frame spam.",
+        "init": false,
+        "live": false
+      },
+      "MaximumDetectionDistance": {
+        "type": "integer",
+        "name": "Maximum Distance",
+        "desc": "Maximum Pal Lens target distance in Unreal units.",
+        "opts": { "min": 250, "max": 10000, "step": 100 },
+        "init": 3500,
+        "live": 3500
+      },
+      "LostTargetHideDelay": {
+        "type": "float",
+        "name": "Lost Target Delay",
+        "desc": "Seconds before a lost target begins fading.",
+        "opts": { "min": 0.0, "max": 3.0, "step": 0.05 },
+        "init": 0.65,
+        "live": 0.65
+      },
+      "InterfaceScale": {
+        "type": "float",
+        "name": "Interface Scale",
+        "desc": "Overall card scale.",
+        "opts": { "min": 0.55, "max": 1.8, "step": 0.05 },
+        "init": 1.0,
+        "live": 1.0
+      },
+      "BodyFontScale": {
+        "type": "float",
+        "name": "Body Font Scale",
+        "desc": "Readability scale for names and values without enlarging the panel.",
+        "opts": { "min": 0.9, "max": 1.25, "step": 0.01 },
+        "init": 1.0,
+        "live": 1.0
+      },
+      "PassiveRankBadgeScale": {
+        "type": "float",
+        "name": "Passive Badge Scale",
+        "desc": "Scale for the framed passive rank arrow badges.",
+        "opts": { "min": 0.75, "max": 1.5, "step": 0.05 },
+        "init": 1.15,
+        "live": 1.15
+      },
+      "PanelWidth": {
+        "type": "integer",
+        "name": "Panel Width",
+        "desc": "Base panel width before scaling.",
+        "opts": { "min": 300, "max": 820, "step": 10 },
+        "init": 410,
+        "live": 410
+      },
+      "PanelPositionX": {
+        "type": "integer",
+        "name": "Panel Position X",
+        "desc": "Horizontal position in reference-resolution pixels.",
+        "opts": { "min": 0, "max": 2560, "step": 5 },
+        "init": 30,
+        "live": 30
+      },
+      "PanelPositionY": {
+        "type": "integer",
+        "name": "Panel Position Y",
+        "desc": "Vertical position in reference-resolution pixels.",
+        "opts": { "min": 0, "max": 1440, "step": 5 },
+        "init": 90,
+        "live": 90
+      },
+      "AutomaticResolutionScaling": {
+        "type": "boolean",
+        "name": "Automatic Resolution Scaling",
+        "desc": "Scale the complete interface from viewport height.",
+        "init": true,
+        "live": true
+      }
+    }
+  },
+  "CONTENT": {
+    "type": "object",
+    "desc": "Visible Pal Lens sections.",
+    "data": {
+      "ShowHealth": { "type": "boolean", "name": "Health", "desc": "Show HP bar.", "init": true, "live": true },
+      "ShowStats": { "type": "boolean", "name": "Combat Stats", "desc": "Show Attack, Defense, and Work Speed.", "init": true, "live": true },
+      "ShowIVs": { "type": "boolean", "name": "IVs", "desc": "Show HP, Attack, and Defense IVs.", "init": true, "live": true },
+      "ShowPassives": { "type": "boolean", "name": "Passives", "desc": "Show passive skills.", "init": true, "live": true },
+      "ShowActiveSkills": { "type": "boolean", "name": "Active Skills", "desc": "Show equipped active skills.", "init": true, "live": true },
+      "ShowWorkSuitability": { "type": "boolean", "name": "Work Suitability", "desc": "Show work types and ranks.", "init": true, "live": true },
+      "ShowDrops": { "type": "boolean", "name": "Possible Drops", "desc": "Show current drop-table entries.", "init": true, "live": true },
+      "ShowCaptureCount": { "type": "boolean", "name": "Capture Count", "desc": "Show the local record count when accessible.", "init": true, "live": true },
+      "ShowOwnedCount": { "type": "boolean", "name": "Owned Count", "desc": "Show Palbox species count when accessible.", "init": true, "live": true },
+      "ShowCompactFooter": { "type": "boolean", "name": "Compact Footer", "desc": "Keep the Capture and Owned summary row in compact layout.", "init": true, "live": true },
+      "AnalyzeHumanNPCs": { "type": "boolean", "name": "Analyze Humans", "desc": "Permit non-player human NPC targets.", "init": false, "live": false },
+      "AnalyzeBasePals": { "type": "boolean", "name": "Analyze Assigned Base Pals", "desc": "Permit Pals controlled by the verified base-camp controller class.", "init": false, "live": false },
+      "ShowPalPortrait": { "type": "boolean", "name": "Pal Portrait", "desc": "Use a resident game portrait when its verified DataTable path is already loaded.", "init": true, "live": true },
+      "ShowDropIcons": { "type": "boolean", "name": "Experimental Drop Icons", "desc": "Attempt each verified item icon once per world. Disabled by default.", "init": false, "live": false },
+      "ShowUnavailableFields": { "type": "boolean", "name": "Unavailable Labels", "desc": "Show N/A instead of hiding missing optional fields.", "init": false, "live": false }
+      ,
+      "HideGuaranteedDropChance": { "type": "boolean", "name": "Hide Guaranteed Chance", "desc": "Hide repeated 100% drop chances.", "init": true, "live": true },
+      "AlwaysShowZeroCounts": { "type": "boolean", "name": "Show Zero Counts", "desc": "Show zero Alpha and Lucky ownership counts.", "init": false, "live": false }
+    }
+  },
+  "IV SETTINGS": {
+    "type": "object",
+    "desc": "IV quality thresholds.",
+    "data": {
+      "BadIVMaximum": {
+        "type": "integer",
+        "name": "Bad IV Maximum",
+        "desc": "Values at or below this are red.",
+        "opts": { "min": 0, "max": 99, "step": 1 },
+        "init": 29,
+        "live": 29
+      },
+      "GoodIVMinimum": {
+        "type": "integer",
+        "name": "Good IV Minimum",
+        "desc": "Values at or above this are green.",
+        "opts": { "min": 1, "max": 100, "step": 1 },
+        "init": 70,
+        "live": 70
+      }
+    }
+  },
+  "PERFORMANCE": {
+    "type": "object",
+    "desc": "Throttled data rates.",
+    "data": {
+      "TargetRefreshInterval": {
+        "type": "float",
+        "name": "Target Refresh",
+        "desc": "Seconds between target acquisition reads.",
+        "opts": { "min": 0.05, "max": 1.0, "step": 0.05 },
+        "init": 0.10,
+        "live": 0.10
+      },
+      "DataRefreshInterval": {
+        "type": "float",
+        "name": "Data Refresh",
+        "desc": "Seconds between dynamic stat reads.",
+        "opts": { "min": 0.10, "max": 3.0, "step": 0.05 },
+        "init": 0.75,
+        "live": 0.75
+      },
+      "DebugLogging": {
+        "type": "boolean",
+        "name": "Debug Logging",
+        "desc": "Enable diagnostic logs.",
+        "init": false,
+        "live": false
+      }
+    }
+  }
+}

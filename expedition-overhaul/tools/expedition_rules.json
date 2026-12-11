@@ -1,0 +1,45 @@
+{
+  "modName": "Complete Expedition Overhaul",
+  "version": "v0.1 EXPERIMENTAL",
+  "generatorVersion": "1.0.0",
+  "expectedCounts": {
+    "missions": 18,
+    "expeditionRewards": 279,
+    "eligibleRewards": 253,
+    "protectedRewards": 26,
+    "emittedProperties": 560
+  },
+  "eligibleItemTypeA": [
+    "EPalItemTypeA::Consume",
+    "EPalItemTypeA::Food",
+    "EPalItemTypeA::Material",
+    "EPalItemTypeA::SpecialWeapon"
+  ],
+  "eligibleMaxStackCount": 9999,
+  "protectedItemTypeA": "EPalItemTypeA::Blueprint",
+  "missions": [
+    { "row": "Dungeon_Grass", "fieldName": "Expedition_Grass", "requiredSeconds": 1800, "classification": "Normal" },
+    { "row": "Dungeon_Forest", "fieldName": "Expedition_Forest", "requiredSeconds": 1800, "classification": "Normal" },
+    { "row": "Dungeon_Volcano", "fieldName": "Expedition_Volcano", "requiredSeconds": 2700, "classification": "Normal" },
+    { "row": "Dungeon_Desert", "fieldName": "Expedition_Desert", "requiredSeconds": 2700, "classification": "Normal" },
+    { "row": "Dungeon_Snow", "fieldName": "Expedition_Snow", "requiredSeconds": 3600, "classification": "Normal" },
+    { "row": "Dungeon_Sakurajima", "fieldName": "Expedition_Sakurajima", "requiredSeconds": 3600, "classification": "Normal" },
+    { "row": "Dungeon_DarkIsland", "fieldName": "Expedition_DarkIsland", "requiredSeconds": 3600, "classification": "Normal" },
+    { "row": "Dungeon_SkyIsland", "fieldName": "Expedition_SkyIsland", "requiredSeconds": 3600, "classification": "Normal" },
+    { "row": "Dungeon_WorldTree", "fieldName": "Expedition_WorldTree", "requiredSeconds": 3600, "classification": "Normal" },
+    { "row": "Dungeon_GrassHard", "fieldName": "Expedition_Grass_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_ForestHard", "fieldName": "Expedition_Forest_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_VolcanoHard", "fieldName": "Expedition_Volcano_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_DesertHard", "fieldName": "Expedition_Desert_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_SnowHard", "fieldName": "Expedition_Snow_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_SakurajimaHard", "fieldName": "Expedition_Sakurajima_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_DarkIslandHard", "fieldName": "Expedition_DarkIsland_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_SkyIslandHard", "fieldName": "Expedition_SkyIsland_Hard", "requiredSeconds": 7200, "classification": "Hard" },
+    { "row": "Dungeon_WorldTreeHard", "fieldName": "Expedition_WorldTree_Hard", "requiredSeconds": 7200, "classification": "Hard" }
+  ],
+  "protectedRewardRows": [
+    2063, 2074, 2075, 2087, 2097, 2098, 2110, 2111, 2112,
+    2123, 2124, 2125, 2135, 2136, 2137, 2142, 2151, 2160,
+    2169, 2178, 2187, 2196, 2205, 8724, 8725, 8726
+  ]
+}

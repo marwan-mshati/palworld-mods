@@ -1,0 +1,1108 @@
+{
+  "DT_ItemLotteryDataTable": {
+    "2041": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2042": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2043": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2044": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2045": {
+      "MinNum": 20,
+      "MaxNum": 60
+    },
+    "2046": {
+      "MinNum": 6,
+      "MaxNum": 10
+    },
+    "2047": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2048": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2049": {
+      "MinNum": 6,
+      "MaxNum": 20
+    },
+    "2050": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "2051": {
+      "MinNum": 2,
+      "MaxNum": 4
+    },
+    "2052": {
+      "MinNum": 14,
+      "MaxNum": 20
+    },
+    "2053": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2054": {
+      "MinNum": 6,
+      "MaxNum": 12
+    },
+    "2055": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2056": {
+      "MinNum": 40,
+      "MaxNum": 80
+    },
+    "2057": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2058": {
+      "MinNum": 6,
+      "MaxNum": 10
+    },
+    "2059": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2060": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2061": {
+      "MinNum": 6,
+      "MaxNum": 20
+    },
+    "2062": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2064": {
+      "MinNum": 4,
+      "MaxNum": 6
+    },
+    "2065": {
+      "MinNum": 20,
+      "MaxNum": 26
+    },
+    "2066": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2067": {
+      "MinNum": 40,
+      "MaxNum": 80
+    },
+    "2068": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2069": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2070": {
+      "MinNum": 6,
+      "MaxNum": 10
+    },
+    "2071": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2072": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2073": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2076": {
+      "MinNum": 6,
+      "MaxNum": 8
+    },
+    "2077": {
+      "MinNum": 26,
+      "MaxNum": 30
+    },
+    "2078": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2079": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2080": {
+      "MinNum": 40,
+      "MaxNum": 80
+    },
+    "2081": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2082": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2083": {
+      "MinNum": 6,
+      "MaxNum": 10
+    },
+    "2084": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2085": {
+      "MinNum": 6,
+      "MaxNum": 16
+    },
+    "2086": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2088": {
+      "MinNum": 8,
+      "MaxNum": 10
+    },
+    "2089": {
+      "MinNum": 30,
+      "MaxNum": 34
+    },
+    "2090": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2091": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2092": {
+      "MinNum": 40,
+      "MaxNum": 80
+    },
+    "2093": {
+      "MinNum": 80,
+      "MaxNum": 120
+    },
+    "2094": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2095": {
+      "MinNum": 6,
+      "MaxNum": 12
+    },
+    "2096": {
+      "MinNum": 6,
+      "MaxNum": 12
+    },
+    "2099": {
+      "MinNum": 10,
+      "MaxNum": 12
+    },
+    "2100": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2101": {
+      "MinNum": 34,
+      "MaxNum": 40
+    },
+    "2102": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2103": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2104": {
+      "MinNum": 100,
+      "MaxNum": 160
+    },
+    "2105": {
+      "MinNum": 30,
+      "MaxNum": 60
+    },
+    "2106": {
+      "MinNum": 10,
+      "MaxNum": 14
+    },
+    "2107": {
+      "MinNum": 6,
+      "MaxNum": 12
+    },
+    "2108": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2109": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2113": {
+      "MinNum": 12,
+      "MaxNum": 14
+    },
+    "2114": {
+      "MinNum": 2,
+      "MaxNum": 4
+    },
+    "2115": {
+      "MinNum": 40,
+      "MaxNum": 44
+    },
+    "2116": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2117": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2118": {
+      "MinNum": 30,
+      "MaxNum": 60
+    },
+    "2119": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2120": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2121": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2122": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2126": {
+      "MinNum": 14,
+      "MaxNum": 16
+    },
+    "2127": {
+      "MinNum": 4,
+      "MaxNum": 6
+    },
+    "2128": {
+      "MinNum": 46,
+      "MaxNum": 50
+    },
+    "2129": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2130": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2131": {
+      "MinNum": 60,
+      "MaxNum": 100
+    },
+    "2132": {
+      "MinNum": 8,
+      "MaxNum": 16
+    },
+    "2133": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2134": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "2138": {
+      "MinNum": 16,
+      "MaxNum": 18
+    },
+    "2139": {
+      "MinNum": 6,
+      "MaxNum": 8
+    },
+    "2140": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2141": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2143": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2144": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2145": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2146": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2147": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2148": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2149": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2150": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2152": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2153": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2154": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2155": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2156": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2157": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "2158": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2159": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2161": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2162": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2163": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2164": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2165": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2166": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2167": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2168": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2170": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2171": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2172": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2173": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2174": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2175": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2176": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2177": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2179": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2180": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2181": {
+      "MinNum": 12,
+      "MaxNum": 24
+    },
+    "2182": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2183": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2184": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2185": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2186": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2188": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2189": {
+      "MinNum": 14,
+      "MaxNum": 22
+    },
+    "2190": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "2191": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2192": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2193": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2194": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2195": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2197": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2198": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2199": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2200": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2201": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2202": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "2203": {
+      "MinNum": 50,
+      "MaxNum": 60
+    },
+    "2204": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2206": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2207": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2208": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2209": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2210": {
+      "MinNum": 20,
+      "MaxNum": 40
+    },
+    "2211": {
+      "MinNum": 2,
+      "MaxNum": 2
+    },
+    "8669": {
+      "MinNum": 10,
+      "MaxNum": 20
+    },
+    "8670": {
+      "MinNum": 30,
+      "MaxNum": 60
+    },
+    "8671": {
+      "MinNum": 16,
+      "MaxNum": 24
+    },
+    "8672": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8673": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8674": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8675": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8676": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8677": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8678": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8679": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8680": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8681": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8682": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8683": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8684": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8685": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8686": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8687": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8688": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8689": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8690": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8691": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8692": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8693": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8694": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8695": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8696": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8697": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8698": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8699": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8700": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8701": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8702": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8703": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8704": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8705": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8706": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8707": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8708": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8709": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8710": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8711": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8712": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8713": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8714": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8715": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8716": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8717": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8718": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8719": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8720": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8721": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8722": {
+      "MinNum": 2,
+      "MaxNum": 6
+    },
+    "8723": {
+      "MinNum": 6,
+      "MaxNum": 14
+    },
+    "8727": {
+      "MinNum": 16,
+      "MaxNum": 18
+    },
+    "8728": {
+      "MinNum": 6,
+      "MaxNum": 10
+    },
+    "8729": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8730": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8731": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8732": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8733": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8734": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8735": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8736": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8737": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8738": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8739": {
+      "MinNum": 4,
+      "MaxNum": 8
+    },
+    "8740": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8741": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8742": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8743": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8744": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8745": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8746": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8747": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8748": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8749": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8750": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8751": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8752": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8753": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8754": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8755": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8756": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8757": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8758": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8759": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8760": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8761": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8762": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8763": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8764": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8765": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8766": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8767": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8768": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8769": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8770": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8771": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8772": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8773": {
+      "MinNum": 4,
+      "MaxNum": 10
+    },
+    "8774": {
+      "MinNum": 18,
+      "MaxNum": 22
+    },
+    "8775": {
+      "MinNum": 12,
+      "MaxNum": 18
+    },
+    "8776": {
+      "MinNum": 2,
+      "MaxNum": 20
+    }
+  },
+  "DT_CharacterTeamMissionDataTable": {
+    "Dungeon_Grass": {
+      "RequiredSeconds": 900,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Forest": {
+      "RequiredSeconds": 900,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Volcano": {
+      "RequiredSeconds": 1350,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Desert": {
+      "RequiredSeconds": 1350,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Snow": {
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Sakurajima": {
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DarkIsland": {
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SkyIsland": {
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_WorldTree": {
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_GrassHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_ForestHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_VolcanoHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DesertHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SnowHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SakurajimaHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DarkIslandHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SkyIslandHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_WorldTreeHard": {
+      "RequiredSeconds": 3600,
+      "RequiredElementType": "None",
+      "RequiredElementNum": 0
+    }
+  }
+}
